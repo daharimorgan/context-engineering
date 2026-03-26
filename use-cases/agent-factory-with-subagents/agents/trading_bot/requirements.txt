@@ -1,0 +1,31 @@
+# Trading Bot Multi-Agent System Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core AI Framework
+pydantic-ai>=0.1.8
+pydantic>=2.0
+pydantic-settings>=2.0
+python-dotenv>=1.0
+
+# HTTP Client
+httpx>=0.27
+
+# Data & Analysis
+pandas>=2.0
+yfinance>=0.2.36
+
+# Storage
+aiosqlite>=0.19
+
+# Telegram Delivery
+python-telegram-bot>=21.0
+
+# Scheduler
+apscheduler>=3.10
+
+# CLI
+rich>=13.0
+
+# Testing
+pytest>=8.0
+pytest-asyncio>=0.23
